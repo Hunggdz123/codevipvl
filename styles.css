@@ -182,13 +182,13 @@ input {
 .convert-card {
   width: 100%;
   padding: 13px 15px 14px;
-  border: 2px solid #c99742;
+  border: 2px solid #83e58f;
   border-radius: 12px;
   background:
-    linear-gradient(145deg, rgba(132, 31, 20, 0.98), rgba(82, 13, 9, 0.99)),
-    #68150e;
+    linear-gradient(145deg, rgba(18, 123, 58, 0.98), rgba(5, 65, 31, 0.99)),
+    #0d6b35;
   box-shadow:
-    inset 0 0 0 1px rgba(255, 222, 125, 0.35),
+    inset 0 0 0 1px rgba(190, 255, 198, 0.35),
     0 12px 35px rgba(0, 0, 0, 0.4);
 }
 
@@ -214,10 +214,15 @@ input {
 
 .form-title {
   display: block;
-  width: 160px;
+  width: 150px;
   height: auto;
-  margin-top: -1px;
-  filter: drop-shadow(0 2px 2px rgba(30, 0, 0, 0.6));
+  margin: 0 auto 2px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px rgba(0, 35, 12, 0.6));
+}
+
+.b33-logo {
+  height: 45px;
 }
 
 .convert-form {
@@ -231,11 +236,11 @@ input {
 .field-group label {
   display: block;
   margin: 0 0 4px;
-  color: #ffdd62;
+  color: #d7ffd7;
   font-size: 14px;
   font-weight: 800;
   line-height: 16px;
-  text-shadow: 0 1px 2px #4c0802;
+  text-shadow: 0 1px 2px #063218;
 }
 
 .field-group input {
@@ -243,24 +248,24 @@ input {
   width: 100%;
   height: 38px;
   padding: 0 12px;
-  border: 1px solid #d5a448;
+  border: 1px solid #8ce596;
   border-radius: 999px;
   outline: 0;
-  color: #fff0c4;
-  background: #210805;
+  color: #effff0;
+  background: #063b1c;
   box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.65);
   font-size: 13px;
   transition: border-color 140ms ease, box-shadow 140ms ease;
 }
 
 .field-group input::placeholder {
-  color: rgba(255, 233, 190, 0.62);
+  color: rgba(222, 255, 226, 0.62);
 }
 
 .field-group input:focus {
-  border-color: #ffe27d;
+  border-color: #d4ffda;
   box-shadow:
-    0 0 0 2px rgba(255, 205, 59, 0.19),
+    0 0 0 2px rgba(159, 255, 173, 0.25),
     inset 0 2px 4px rgba(0, 0, 0, 0.65);
 }
 
@@ -271,13 +276,13 @@ input {
   gap: 9px;
   margin: 0 0 8px;
   padding: 6px 10px;
-  border: 1px solid #d5a448;
+  border: 1px solid #8ce596;
   border-radius: 6px;
-  color: #ffdd62;
-  background: #210805;
+  color: #d7ffd7;
+  background: #063b1c;
   font-size: 12px;
   font-weight: 700;
-  text-shadow: 0 1px 2px #4c0802;
+  text-shadow: 0 1px 2px #063218;
 }
 
 .human-check input {
@@ -285,7 +290,7 @@ input {
   height: 18px;
   flex: 0 0 auto;
   margin: 0;
-  accent-color: #ffad18;
+  accent-color: #39d353;
   cursor: pointer;
 }
 
@@ -300,17 +305,17 @@ input {
   align-items: center;
   justify-content: center;
   margin-top: 12px;
-  border: 1px solid #ffe27d;
+  border: 1px solid #c9ffd0;
   border-radius: 999px;
   color: #fff;
-  background: linear-gradient(180deg, #ffbd2c 0%, #ff8a00 100%);
+  background: linear-gradient(180deg, #65e66f 0%, #159447 100%);
   box-shadow:
     inset 0 1px 1px rgba(255, 255, 255, 0.55),
     0 2px 5px rgba(43, 5, 0, 0.45);
   font-size: 14px;
   font-weight: 850;
   cursor: pointer;
-  text-shadow: 0 1px 1px rgba(118, 45, 0, 0.6);
+  text-shadow: 0 1px 1px rgba(0, 67, 25, 0.6);
   transition: filter 140ms ease, transform 140ms ease;
 }
 
@@ -357,12 +362,12 @@ input {
 }
 
 .convert-card.is-success {
-  border-color: #c99742;
+  border-color: #83e58f;
   background:
-    linear-gradient(145deg, rgba(132, 31, 20, 0.98), rgba(82, 13, 9, 0.99)),
-    #68150e;
+    linear-gradient(145deg, rgba(18, 123, 58, 0.98), rgba(5, 65, 31, 0.99)),
+    #0d6b35;
   box-shadow:
-    inset 0 0 0 1px rgba(255, 222, 125, 0.35),
+    inset 0 0 0 1px rgba(190, 255, 198, 0.35),
     0 12px 35px rgba(0, 0, 0, 0.4);
   animation: success-pop-in 2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
   transform-origin: center;
@@ -401,7 +406,7 @@ input {
 
 .result-details {
   margin: 0;
-  color: #ffdd62;
+  color: #d7ffd7;
   font-size: 13px;
 }
 
@@ -411,9 +416,9 @@ input {
   gap: 12px;
   margin: 0 0 8px;
   padding: 9px 12px;
-  border: 1px solid #d5a448;
+  border: 1px solid #8ce596;
   border-radius: 999px;
-  background: #210805;
+  background: #063b1c;
 }
 
 .result-details dd {
