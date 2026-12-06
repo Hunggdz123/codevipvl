@@ -122,12 +122,13 @@ input {
 
 .desktop-nav img {
   object-fit: fill;
+  filter: hue-rotate(280deg) saturate(1.15);
   transition: filter 150ms ease, transform 150ms ease;
 }
 
 .desktop-nav a:hover img,
 .mobile-nav a:hover img {
-  filter: brightness(1.08);
+  filter: hue-rotate(280deg) saturate(1.15) brightness(1.08);
   transform: translateY(-1px);
 }
 
@@ -531,6 +532,7 @@ input {
     width: 100%;
     height: 100%;
     object-fit: fill;
+    filter: hue-rotate(280deg) saturate(1.15);
   }
 
   .game-stage {
@@ -558,6 +560,7 @@ input {
 
   .mobile-nav img {
     object-fit: fill;
+    filter: hue-rotate(280deg) saturate(1.15);
     transition: filter 150ms ease, transform 150ms ease;
   }
 
